@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "RequestModel",
+            "lineNumber": 8,
+            "object": true,
+            "qualifiedClassName": "RequestModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "RequestModel.h",
+    "outputRevision": 69
+}

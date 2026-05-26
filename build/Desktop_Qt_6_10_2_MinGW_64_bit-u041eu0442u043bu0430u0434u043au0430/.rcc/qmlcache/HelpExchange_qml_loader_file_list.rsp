@@ -1,0 +1,14 @@
+--resource
+C:/ProgramData/QtCreator/Links/c58214efbe7536db4ca76ee7df5ef8c3/.qt/rcc/qmake_HelpExchange.qrc
+--resource
+C:/ProgramData/QtCreator/Links/c58214efbe7536db4ca76ee7df5ef8c3/.qt/rcc/HelpExchange_raw_qml_0.qrc
+/HelpExchange/qml/main.qml
+/HelpExchange/qml/HomePage.qml
+/HelpExchange/qml/RequestPage.qml
+/HelpExchange/qml/AboutPage.qml
+/HelpExchange/qml/FaqPage.qml
+/HelpExchange/qml/ProfilePage.qml
+/HelpExchange/qml/LoginPage.qml
+/HelpExchange/qml/RegistrationPage.qml
+/HelpExchange/qml/components/RequestCard.qml
+/HelpExchange/qml/components/StatCard.qml

@@ -1,0 +1,14 @@
+[
+    {
+        "avatarInitial": "Д",
+        "email": "demo@example.com",
+        "name": "Демо Пользователь",
+        "password": "123"
+    },
+    {
+        "avatarInitial": "р",
+        "email": "rrrr@gmail.com",
+        "name": "рома",
+        "password": "12345678"
+    }
+]

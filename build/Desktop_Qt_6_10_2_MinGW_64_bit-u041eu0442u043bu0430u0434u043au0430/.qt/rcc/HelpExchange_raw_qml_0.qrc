@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/HelpExchange/">
+    <file alias="qml/main.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/main.qml</file>
+    <file alias="qml/HomePage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/HomePage.qml</file>
+    <file alias="qml/RequestPage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/RequestPage.qml</file>
+    <file alias="qml/AboutPage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/AboutPage.qml</file>
+    <file alias="qml/FaqPage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/FaqPage.qml</file>
+    <file alias="qml/ProfilePage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/ProfilePage.qml</file>
+    <file alias="qml/LoginPage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/LoginPage.qml</file>
+    <file alias="qml/RegistrationPage.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/RegistrationPage.qml</file>
+    <file alias="qml/components/RequestCard.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/components/RequestCard.qml</file>
+    <file alias="qml/components/StatCard.qml">C:/ProgramData/QtCreator/Links/438df13656f4c633383f0b97c90f9b22/qml/components/StatCard.qml</file>
+  </qresource>
+</RCC>
+

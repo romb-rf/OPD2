@@ -1,0 +1,14 @@
+module HelpExchange
+typeinfo HelpExchange.qmltypes
+prefer :/HelpExchange/
+HomePage 1.0 qml/HomePage.qml
+RequestPage 1.0 qml/RequestPage.qml
+AboutPage 1.0 qml/AboutPage.qml
+FaqPage 1.0 qml/FaqPage.qml
+ProfilePage 1.0 qml/ProfilePage.qml
+LoginPage 1.0 qml/LoginPage.qml
+RegistrationPage 1.0 qml/RegistrationPage.qml
+RequestCard 1.0 qml/components/RequestCard.qml
+StatCard 1.0 qml/components/StatCard.qml
+depends QtQuick
+

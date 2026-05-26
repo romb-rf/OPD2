@@ -1,0 +1,55 @@
+{
+    "classes": [
+        {
+            "className": "ResponseManager",
+            "lineNumber": 9,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "requestId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "responderEmail",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "requestTitle",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 15,
+                    "name": "respondToRequest",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "requestId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "isConst": true,
+                    "lineNumber": 16,
+                    "name": "getResponseCountForRequest",
+                    "returnType": "int"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "ResponseManager",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "ResponseManager.h",
+    "outputRevision": 69
+}
