@@ -94,11 +94,11 @@ clean: CMakeFiles/HelpExchange_autogen.dir/clean
 
 # All Build rule for target.
 CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_copy_qml.dir/all
+CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all
+CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_qmlimportscan.dir/all
 CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_copy_res.dir/all
 CMakeFiles/HelpExchange.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
 CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_autogen.dir/all
-CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_qmlimportscan.dir/all
-CMakeFiles/HelpExchange.dir/all: CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\HelpExchange.dir\build.make CMakeFiles/HelpExchange.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\HelpExchange.dir\build.make CMakeFiles/HelpExchange.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\ProgramData\QtCreator\Links\c58214efbe7536db4ca76ee7df5ef8c3\CMakeFiles --progress-num=1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39 "Built target HelpExchange"
@@ -491,9 +491,9 @@ CMakeFiles/HelpExchange_qmlimportscan.dir/clean:
 
 # All Build rule for target.
 CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all: CMakeFiles/HelpExchange_copy_qml.dir/all
+CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all: CMakeFiles/HelpExchange_qmlimportscan.dir/all
 CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all: CMakeFiles/HelpExchange_copy_res.dir/all
 CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all: CMakeFiles/generate_qmlls_build_ini_file.dir/all
-CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/all: CMakeFiles/HelpExchange_qmlimportscan.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\HelpExchange_autogen_timestamp_deps.dir\build.make CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\HelpExchange_autogen_timestamp_deps.dir\build.make CMakeFiles/HelpExchange_autogen_timestamp_deps.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=C:\ProgramData\QtCreator\Links\c58214efbe7536db4ca76ee7df5ef8c3\CMakeFiles --progress-num= "Built target HelpExchange_autogen_timestamp_deps"

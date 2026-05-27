@@ -76,3 +76,10 @@ void RequestModel::clear()
     m_requests.clear();
     endResetModel();
 }
+QVariant RequestModel::get(int index) const {
+    if (index < 0 || index >= m_requests.count()) {
+        return QVariant();
+    }
+    // Возвращаем сам объект, QML сам разберётся со свойствами
+    return QVariant::fromValue(m_requests.at(index));
+}

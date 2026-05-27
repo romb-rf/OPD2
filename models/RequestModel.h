@@ -31,7 +31,8 @@ public:
     void addRequest(const RequestItem &request);
     void removeRequest(int id);
     void clear();
-
+    // ... внутри класса RequestModel, в public секции ...
+    Q_INVOKABLE QVariant get(int index) const;
 private:
     QList<RequestItem> m_requests;
 };

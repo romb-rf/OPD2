@@ -16,7 +16,7 @@
                         {
                             "codegenResult": 2,
                             "column": 5,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "refreshList",
                             "line": 17,
                             "message": "Cannot access value for name dataManager"
@@ -200,7 +200,7 @@
                         {
                             "codegenResult": 2,
                             "column": 28,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onRespond",
                             "line": 82,
                             "message": "Cannot access value for name responseManager"

@@ -3,6 +3,22 @@
         {
             "className": "RequestModel",
             "lineNumber": 8,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "isConst": true,
+                    "lineNumber": 35,
+                    "name": "get",
+                    "returnType": "QVariant"
+                }
+            ],
             "object": true,
             "qualifiedClassName": "RequestModel",
             "superClasses": [

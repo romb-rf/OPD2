@@ -403,6 +403,8 @@ CMakeFiles/HelpExchange.dir/main.cpp.obj: E:/HelpExchange/main.cpp \
  C:/Qt/6.10.2/mingw_64/include/QtQuickControls2/qquickstyle.h \
  C:/Qt/6.10.2/mingw_64/include/QtQuickControls2/qtquickcontrols2global.h \
  C:/Qt/6.10.2/mingw_64/include/QtQuickControls2/qtquickcontrols2exports.h \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/QCoreApplication \
+ C:/Qt/6.10.2/mingw_64/include/QtCore/qcoreapplication.h \
  E:/HelpExchange/DataManager.h \
  C:/Qt/6.10.2/mingw_64/include/QtCore/QObject \
  C:/Qt/6.10.2/mingw_64/include/QtCore/qobject.h \
